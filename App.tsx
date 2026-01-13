@@ -243,7 +243,7 @@ function App() {
             {/* Logo */}
             <div className="text-center mb-10">
               <div className="text-8xl mb-4">📚</div>
-              <h1 className="text-4xl font-bold text-teal-900 mb-2">Exam Online</h1>
+              <h1 className="text-4xl font-bold text-teal-900 mb-2">EasyMaths Exams</h1>
               <p className="text-teal-600 text-lg">Hệ thống thi trực tuyến</p>
             </div>
 
@@ -304,7 +304,7 @@ function App() {
 
             {/* Footer */}
             <p className="text-center text-teal-600 mt-8 text-sm">
-              Powered by Firebase • Made with ❤️
+              Từng bước nhỏ, tiến bộ lớn • Made with MĐ❤️
             </p>
           </div>
         </div>
