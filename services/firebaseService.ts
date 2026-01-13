@@ -29,14 +29,15 @@ import {
 import { Exam, Room, Submission, StudentInfo, User, Role, Question } from '../types';
 
 // ============ FIREBASE CONFIG ============
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "THỰC TẾ",
-  authDomain: "THỰC TẾ",
-  projectId: "stuchat-project",
-  storageBucket: "THỰC TẾ",
-  messagingSenderId: "THỰC TẾ",
-  appId: "THỰC TẾ",
-  measurementId: "THỰC TẾ"
+  apiKey: "AIzaSyD3BnKE8tRToHir91_XItO9Z5bz-CvVAPA",
+  authDomain: "dethitoanmd.firebaseapp.com",
+  projectId: "dethitoanmd",
+  storageBucket: "dethitoanmd.firebasestorage.app",
+  messagingSenderId: "429859754274",
+  appId: "1:429859754274:web:44ba82e2ec398c0882157b",
+  measurementId: "G-CPT0HWTSK3"
 };
 
 // Initialize Firebase
